@@ -21,6 +21,8 @@
   .project h3 { margin:0 0 4px; font-size:1.08rem; }
   .tags { font-family: system-ui, sans-serif; font-size:0.82rem; color:var(--muted); margin-bottom:6px; }
   .project p { margin:0; }
+  .code { font-family: system-ui, sans-serif; font-size:0.9rem; margin-top:6px; }
+  .code a { color:var(--accent); }
   ul.skills { padding-left:18px; margin:0; }
   ul.skills li { margin:3px 0; }
   .pub { font-size:0.97rem; }
@@ -33,6 +35,7 @@
     <h1>Vijeesh Kakkadan</h1>
     <p>Electronics engineer with an MSc in Computer Networks and Systems Security. Based in Basildon, UK.</p>
     <nav>
+      <a href="https://github.com/Vijeesh-Kakkadan">GitHub</a>
       <a href="mailto:vijeeshkakkadan@gmail.com">Email</a>
       <a href="https://www.linkedin.com/in/vijeeshkakkadan">LinkedIn</a>
       <a href="https://doi.org/10.5281/zenodo.1227181">Publication</a>
@@ -48,6 +51,7 @@
     <h3>Phishing website detection with machine learning</h3>
     <div class="tags">Python · Scikit learn · XGBoost · AWS EC2 · REST API · MSc project</div>
     <p>I built a system that finds phishing websites. I trained and compared six models, including Decision Tree, Random Forest, XGBoost and a small neural network. I then ran the best one on AWS EC2 behind a REST API so other software could use it.</p>
+    <div class="code"><a href="https://github.com/Vijeesh-Kakkadan/phishing-url-detection">View the code on GitHub</a></div>
   </div>
 
   <div class="project">
@@ -63,9 +67,10 @@
   </div>
 
   <div class="project">
-    <h3>Patient monitor</h3>
-    <div class="tags">PIC microcontroller · Sensors · PCB design</div>
-    <p>A PIC based device that checks heartbeat and temperature in real time. I connected the sensors and designed the circuit board.</p>
+    <h3>RedTacton patient monitor</h3>
+    <div class="tags">PIC16F877A · Embedded C · Sensors · Diploma project</div>
+    <p>A PIC based device that checks heartbeat and temperature in real time, shows them on an LCD and sends them over UART through a RedTacton plate, where the human body carries the signal. An alarm turns on if a reading goes out of range.</p>
+    <div class="code"><a href="https://github.com/Vijeesh-Kakkadan/redtacton-patient-monitor">View the code and circuits on GitHub</a></div>
   </div>
 
   <div class="project">
