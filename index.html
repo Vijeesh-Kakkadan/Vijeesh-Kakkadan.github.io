@@ -1,218 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vijeesh Kakkadan | Portfolio</title>
-  <meta name="description" content="Portfolio of Vijeesh Kakkadan. IT Support, Systems, Networking, DevOps learning, and projects." />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vijeesh Kakkadan | Electronics, FPGA and Security</title>
+<meta name="description" content="Projects by Vijeesh Kakkadan: FPGA design in Verilog, embedded systems and machine learning for security.">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6475; --line:#e3e6ec; --accent:#1f5fbf; --bg:#fbfbfd; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .wrap { max-width:820px; margin:0 auto; padding:48px 22px 64px; }
+  header h1 { margin:0; font-size:2.2rem; }
+  header p { margin:6px 0 0; color:var(--muted); font-family: system-ui, sans-serif; font-size:0.98rem; }
+  nav { margin-top:14px; font-family: system-ui, sans-serif; font-size:0.95rem; }
+  nav a { color:var(--accent); text-decoration:none; margin-right:16px; }
+  nav a:hover { text-decoration:underline; }
+  h2 { font-size:1.3rem; margin:44px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  .project { padding:16px 0; border-bottom:1px solid var(--line); }
+  .project:last-child { border-bottom:none; }
+  .project h3 { margin:0 0 4px; font-size:1.08rem; }
+  .tags { font-family: system-ui, sans-serif; font-size:0.82rem; color:var(--muted); margin-bottom:6px; }
+  .project p { margin:0; }
+  ul.skills { padding-left:18px; margin:0; }
+  ul.skills li { margin:3px 0; }
+  .pub { font-size:0.97rem; }
+  footer { margin-top:48px; font-family: system-ui, sans-serif; font-size:0.85rem; color:var(--muted); }
+</style>
 </head>
-
 <body>
-  <header class="header">
-    <div class="container header-inner">
-      <a class="logo" href="#top">VK</a>
-
-      <nav class="nav" id="nav">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact" class="btn">Contact</a>
-      </nav>
-
-      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
-    </div>
+<div class="wrap">
+  <header>
+    <h1>Vijeesh Kakkadan</h1>
+    <p>Electronics engineer with an MSc in Computer Networks and Systems Security. Based in Basildon, UK.</p>
+    <nav>
+      <a href="mailto:vijeeshkakkadan@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/vijeeshkakkadan">LinkedIn</a>
+      <a href="https://doi.org/10.5281/zenodo.1227181">Publication</a>
+    </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="badge">Open to opportunities</p>
-          <h1>Hi, I’m <span class="accent">Vijeesh</span>.</h1>
-          <p class="subtitle">
-            IT Support Specialist building skills in systems, networking, and DevOps.
-            I like solving problems, improving processes, and learning fast.
-          </p>
+  <h2>About me</h2>
+  <p>I studied electronics first, with a three year diploma and then a BTech in Electronics and Communication Engineering at the University of Calicut. In 2024 I finished an MSc in Computer Networks and Systems Security at the University of Hertfordshire with Commendation. I like work where a design ends up running on real hardware, and I am now looking for a PhD or research engineering role in FPGA design, hardware for AI or hardware security.</p>
 
-          <div class="hero-actions">
-            <a class="btn" href="#projects">View Projects</a>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
-          </div>
+  <h2>Projects</h2>
 
-          <div class="links">
-            <a href="https://www.linkedin.com/in/vijeeshkakkadan/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <span class="dot">•</span>
-            <a href="https://github.com/Vijeesh-Kakkadan" target="_blank" rel="noreferrer">GitHub</a>
-            <span class="dot">•</span>
-            <a href="Vijeesh_Kakkadan_CV_Junior_IT_Support_Technician_RedTechnology.pdf" download>Download CV</a>
-          </div>
-        </div>
+  <div class="project">
+    <h3>Phishing website detection with machine learning</h3>
+    <div class="tags">Python · Scikit learn · XGBoost · AWS EC2 · REST API · MSc project</div>
+    <p>I built a system that finds phishing websites. I trained and compared six models, including Decision Tree, Random Forest, XGBoost and a small neural network. I then ran the best one on AWS EC2 behind a REST API so other software could use it.</p>
+  </div>
 
-        <div class="card hero-card">
-          <h2 class="card-title">Quick Info</h2>
-          <ul class="info">
-            <li><span>Location</span><b>Basildon, Essex (UK)</b></li>
-            <li><span>Focus</span><b>IT Support, Systems, Networking, DevOps</b></li>
-            <li><span>Strengths</span><b>Troubleshooting, customer support, documentation</b></li>
-          </ul>
-          <p class="small">
-            Tip: Replace the links above with your real GitHub and LinkedIn URLs.
-          </p>
-        </div>
-      </div>
-    </section>
+  <div class="project">
+    <h3>Hamming (7,4) error correction on an FPGA</h3>
+    <div class="tags">Verilog · VHDL · Xilinx Spartan 6 · BTech group project</div>
+    <p>Five of us wrote a Hamming (7,4) encoder and decoder in Verilog and tested them in simulation. We then ran the encoder on a Spartan 6 FPGA board. I also worked on Reed Solomon encoders in Verilog and VHDL. The work was presented at a national conference and published in a journal.</p>
+  </div>
 
-    <section id="about" class="section">
-      <div class="container">
-        <h2>About</h2>
-        <p class="lead">
-          I’m an IT Support Specialist with a strong interest in building a long term career in systems and cloud.
-          I’ve worked in customer-facing environments and I enjoy structured problem-solving, incident handling, and clear communication.
-        </p>
+  <div class="project">
+    <h3>Haemoglobin checker without needles</h3>
+    <div class="tags">Embedded systems · Optical sensing · Signal processing</div>
+    <p>A small device that measures haemoglobin through the skin using light. I handled the light sensor signal and the processing.</p>
+  </div>
 
-        <div class="grid-2">
-          <div class="card">
-            <h3>What I do</h3>
-            <ul class="bullets">
-              <li>Help users resolve hardware, software, and account issues.</li>
-              <li>Document fixes and follow processes for incident reporting.</li>
-              <li>Learn and practice Linux, networking fundamentals, and cloud basics.</li>
-            </ul>
-          </div>
+  <div class="project">
+    <h3>Patient monitor</h3>
+    <div class="tags">PIC microcontroller · Sensors · PCB design</div>
+    <p>A PIC based device that checks heartbeat and temperature in real time. I connected the sensors and designed the circuit board.</p>
+  </div>
 
-          <div class="card">
-            <h3>What I’m learning</h3>
-            <ul class="bullets">
-              <li>DevOps basics: Git, CI/CD, containers.</li>
-              <li>AWS fundamentals.</li>
-              <li>Improving scripts and automation with Python.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
+  <div class="project">
+    <h3>IoT weather station</h3>
+    <div class="tags">ESP8266 · WiFi · MATLAB</div>
+    <p>A weather station built with an ESP8266 that sends sensor data over WiFi. I used MATLAB to study the data and predict the weather.</p>
+  </div>
 
-    <section id="skills" class="section">
-      <div class="container">
-        <h2>Skills</h2>
-        <p class="lead">A snapshot of tools and areas I work with.</p>
+  <div class="project">
+    <h3>Smart parking system</h3>
+    <div class="tags">Embedded IoT · Ultrasonic and IR sensors</div>
+    <p>An IoT system that finds free parking spaces in real time using sensors.</p>
+  </div>
 
-        <div class="chips">
-          <span class="chip">IT Support</span>
-          <span class="chip">Troubleshooting</span>
-          <span class="chip">Incident Handling</span>
-          <span class="chip">Customer Service</span>
-          <span class="chip">Networking Basics</span>
-          <span class="chip">Linux Basics</span>
-          <span class="chip">Python (basic)</span>
-          <span class="chip">Git (basic)</span>
-          <span class="chip">Documentation</span>
-        </div>
-      </div>
-    </section>
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li><strong>Programming:</strong> Python, C, C++, MATLAB, Verilog, VHDL</li>
+    <li><strong>Digital design:</strong> FPGA design and simulation, Xilinx Vivado and ISE, Spartan 6</li>
+    <li><strong>Embedded:</strong> PIC, Arduino, ESP8266, sensors, PCB design</li>
+    <li><strong>Security:</strong> Network security, cryptography, secure programming, Wireshark</li>
+    <li><strong>Machine learning:</strong> Scikit learn, XGBoost, building and testing models</li>
+    <li><strong>Hardware:</strong> Fault finding on electronic boards, soldering, testing</li>
+  </ul>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Projects</h2>
-        <p class="lead">A few things I’ve built or worked on. Replace these with your real links.</p>
+  <h2>Publication</h2>
+  <p class="pub">Amrutha P. V., Archana Surendran, Henna David, Jaison Joju Chirayath, Vijeesh Kakkadan, Sarika K. T., "Testing and Verification of (7,4) Hamming Code using HDL," <em>International Journal of Engineering Sciences and Research Technology</em>, 2018. <a href="https://doi.org/10.5281/zenodo.1227181">DOI: 10.5281/zenodo.1227181</a></p>
 
-        <div class="projects">
-          <article class="card project">
-            <h3>Phishing URL Detection (ML)</h3>
-            <p>
-              Built a cloud-based phishing URL detection system using ML/DL approaches, feature extraction, and evaluation.
-            </p>
-            <div class="project-tags">
-              <span>Python</span><span>ML</span><span>Security</span>
-            </div>
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noreferrer">GitHub Repo</a>
-              <a href="#" target="_blank" rel="noreferrer">Demo</a>
-            </div>
-          </article>
-
-          <article class="card project">
-            <h3>IoT Weather Monitoring (ESP8266)</h3>
-            <p>
-              Real time sensor integration with microcontroller and basic prediction workflow.
-            </p>
-            <div class="project-tags">
-              <span>IoT</span><span>ESP8266</span><span>Arduino</span>
-            </div>
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noreferrer">Project Notes</a>
-            </div>
-          </article>
-
-          <article class="card project">
-            <h3>PLC, SCADA, HMI Training Work</h3>
-            <p>
-              Siemens PLC and HMI training projects including basic automation logic and simulations.
-            </p>
-            <div class="project-tags">
-              <span>PLC</span><span>SCADA</span><span>HMI</span>
-            </div>
-            <div class="project-links">
-              <a href="#" target="_blank" rel="noreferrer">Summary</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container">
-        <h2>Contact</h2>
-        <p class="lead">Fastest way to reach me is email.</p>
-
-        <div class="grid-2">
-          <div class="card">
-            <h3>Message</h3>
-            <form class="form" action="mailto:vijeeshkakkadan@gmail.com" method="post" enctype="text/plain">
-              <label>
-                Your name
-                <input type="text" name="name" placeholder="Your name" required />
-              </label>
-              <label>
-                Your email
-                <input type="email" name="email" placeholder="you@example.com" required />
-              </label>
-              <label>
-                Message
-                <textarea name="message" rows="5" placeholder="What can I help with?" required></textarea>
-              </label>
-              <button class="btn" type="submit">Send</button>
-              <p class="small">
-                This opens your email app. If you want a real contact form (no email app), tell me and I’ll set up a free Formspree option.
-              </p>
-            </form>
-          </div>
-
-          <div class="card">
-            <h3>Details</h3>
-            <ul class="info">
-              <li><span>Email</span><b>vijeeshkakkadan@gmail.com</b></li>
-              <li><span>GitHub</span><b>github.com/your-username</b></li>
-              <li><span>LinkedIn</span><b>linkedin.com/in/your-handle</b></li>
-            </ul>
-            <p class="small">
-              Update these links so recruiters can click straight through.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Vijeesh Kakkadan</p>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer>Vijeesh Kakkadan · vijeeshkakkadan@gmail.com</footer>
+</div>
 </body>
 </html>
-
